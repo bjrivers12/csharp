@@ -1,11 +1,18 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
-string numberString = "123";
-int result = int.Parse(numberString);
+//implicitly typed variables
+var myFavoriteeGenre = "LitRPGs";
 
-string myBoolString = "123";
+var myNum = 13;
 
-bool myBool = Convert.ToBoolean(myBoolString);
-Console.WriteLine("my bool is " + myBool);
+var yourNumber = 14;
+
+int ourNumber = myNum + yourNumber;
+
+
+//Referece Typee
+//explicitly typed variables
+string myName = "Denis";
+
 
 Console.ReadKey();
